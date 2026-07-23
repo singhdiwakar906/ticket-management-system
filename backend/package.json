@@ -1,0 +1,24 @@
+{
+  "name": "support-ticket-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Support Ticket Management System",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js",
+    "test": "vitest run",
+    "db:push": "prisma db push",
+    "db:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.12.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "prisma": "^5.12.1",
+    "supertest": "^6.3.4",
+    "vitest": "^1.4.0"
+  }
+}
